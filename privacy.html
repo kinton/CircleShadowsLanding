@@ -1,0 +1,76 @@
+<!doctype html>
+<!--
+  The privacy policy Google Play requires of every app, including one that collects nothing.
+
+  This is the SOURCE. It is published by copying it to the site that the store listing names as the
+  developer website — see README.md ▸ "The privacy policy". Two things have to stay true of it:
+
+    * it must match the Data Safety form in Play Console, line for line; and
+    * it must be updated BEFORE a build that collects anything reaches players. Turning the ad SDK
+      on is exactly such a build (docs/ADS.md §7), and the release refuses to serve ads until
+      AdConsent.PrivacyPolicyUrl points at the published copy.
+
+  Every claim below was checked against the code on 2026-08-12: no analytics of any kind, the
+  vendored plugin's AppMetrica hook is passed an empty key, and the only writes are user://save.json
+  and user://audio.json, which live in the app's private storage and leave the device with nothing.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Circle Shadows — Privacy Policy</title>
+  <style>
+    :root { color-scheme: dark light; }
+    body {
+      margin: 0 auto; padding: 48px 24px 96px; max-width: 44rem;
+      background: #0A1020; color: #D6DFF2;
+      font: 17px/1.65 "Avenir Next", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    }
+    h1 { font-size: 2rem; letter-spacing: .04em; color: #F2F6FF; margin: 0 0 .2em; }
+    h2 { font-size: 1.15rem; margin: 2.2em 0 .6em; color: #E8C077; letter-spacing: .02em; }
+    .sub { color: #8FA6CC; margin: 0 0 2.5em; }
+    ul { padding-left: 1.2em; }
+    li { margin: .4em 0; }
+    a { color: #7FB7FF; }
+    .updated { margin-top: 3.5em; color: #6F82A6; font-size: .92rem; }
+    strong { color: #F2F6FF; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p class="sub">Circle Shadows · <code>dev.fin.circleshadows</code></p>
+
+  <p><strong>Circle Shadows does not collect, transmit, or share any personal data.</strong> There is
+  no account to create, nothing to sign in to, and no analytics of any kind in the app.</p>
+
+  <h2>What the game stores</h2>
+  <p>The game saves two small files in its own private storage on your device:</p>
+  <ul>
+    <li>which levels you have finished, which one you are on, and which lessons you have seen;</li>
+    <li>your sound settings.</li>
+  </ul>
+  <p>Both stay on the device. Nothing is uploaded, and no one — including the developer — can read
+  them. Uninstalling the game deletes them.</p>
+
+  <h2>What the game does not do</h2>
+  <ul>
+    <li>No analytics, telemetry, crash reporting, or usage tracking.</li>
+    <li>No advertising, and no advertising identifier is read.</li>
+    <li>No location, contacts, photos, microphone, or camera access.</li>
+    <li>No data is sold or shared with anyone, because none is collected.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>The game is suitable for all ages and collects no data from anyone, children included.</p>
+
+  <h2>Changes</h2>
+  <p>If a future version of the game ever collects anything — for example if advertising is added —
+  this policy will be updated to say exactly what, and the update will be published here before that
+  version reaches players.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: <a href="mailto:t6gpppvdt@mozmail.com">t6gpppvdt@mozmail.com</a></p>
+
+  <p class="updated">Last updated: 12 August 2026</p>
+</body>
+</html>
